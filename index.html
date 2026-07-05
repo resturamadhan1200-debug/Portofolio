@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restu Ramadhan - Tutor Matematika, IPA & Fisika</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563EB',
+                        secondary: '#10B981',
+                        accent: '#FBBF24',
+                        background: '#F8FAFC',
+                        surface: '#FFFFFF',
+                        text: '#1F2937',
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Poppins', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'btn': '14px',
+                        'card': '20px',
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 30px rgba(0, 0, 0, 0.03)',
+                        'hover': '0 20px 40px -10px rgba(37, 99, 235, 0.12)',
+                        'card-shadow': '0 10px 30px -5px rgba(0, 0, 0, 0.05)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { background-color: #F8FAFC; color: #1F2937; }
+        .glass-nav { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(226, 232, 240, 0.8); }
+        .gradient-text { background: linear-gradient(135deg, #2563EB, #10B981); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(3deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        .animate-float { animation: float 6s ease-in-out infinite; }
+        .animate-float-delayed { animation: float 6s ease-in-out 3s infinite; }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-primary selection:text-white">
+
+    <nav class="fixed w-full top-0 z-50 glass-nav transition-all">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-12 py-4 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="font-display font-bold text-xl text-text tracking-tight">Restu Ramadhan</span>
+                <span class="text-xs text-primary font-semibold tracking-wider uppercase">Tutor MTK, IPA & Fisika</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-600">
+                <a href="#beranda" class="hover:text-primary transition-colors">Beranda</a>
+                <a href="#tentang" class="hover:text-primary transition-colors">Tentang</a>
+                <a href="#program" class="hover:text-primary transition-colors">Program</a>
+                <a href="#pengalaman" class="hover:text-primary transition-colors">Pengalaman</a>
+                <a href="#faq" class="hover:text-primary transition-colors">FAQ</a>
+            </div>
+            <a href="#kontak" class="bg-primary text-white text-sm font-semibold py-3 px-6 rounded-btn shadow-soft hover:shadow-hover hover:-translate-y-0.5 transition-all duration-300">
+                Hubungi Saya
+            </a>
+        </div>
+    </nav>
+
+    <main class="max-w-[1440px] mx-auto px-6 lg:px-12 pt-32 pb-20">
+        
+        <section id="beranda" class="grid lg:grid-cols-12 gap-12 items-center min-h-[80vh]">
+            
+            <div class="lg:col-span-5 flex flex-col space-y-6">
+                
+                <div class="flex items-center gap-4 bg-white p-3 pr-6 rounded-full shadow-soft border border-gray-100 w-max">
+                    <img src="images/profil.jpg" alt="Restu Ramadhan" class="w-14 h-14 rounded-full object-cover ring-4 ring-blue-50">
+                    <div>
+                        <div class="font-display font-bold text-gray-800 text-sm">Restu Ramadhan</div>
+                        <div class="text-xs text-gray-400">Pendidikan Fisika UNSRI</div>
+                    </div>
+                </div>
+                
+                <h1 class="font-display text-4xl lg:text-5xl font-extrabold leading-[1.15] text-text tracking-tight">
+                    Eksakta Lebih Mudah <br/>
+                    <span class="gradient-text">Tanpa Takut Rumus</span>
+                </h1>
+                
+                <p class="text-base text-gray-500 leading-relaxed max-w-md text-justify">
+                    Membantu siswa SD & SMP menguasai Matematika & IPA, serta mendampingi siswa SMA menaklukkan rumus rumit Fisika dengan konsep yang terstruktur dan mudah dipahami.
+                </p>
+                
+                <div class="flex gap-4 pt-2">
+                    <a href="#kontak" class="bg-primary text-white font-semibold py-3.5 px-8 rounded-btn shadow-soft hover:shadow-hover hover:-translate-y-0.5 transition-all">Hubungi Saya</a>
+                    <a href="#program" class="bg-white border border-gray-200 text-gray-700 font-semibold py-3.5 px-8 rounded-btn hover:bg-gray-50 transition-all">Lihat Program</a>
+                </div>
+
+                <div class="grid grid-cols-3 gap-3 pt-6 border-t border-gray-100 mt-4">
+                    <div class="bg-white p-3 rounded-card border border-gray-50 shadow-soft text-center">
+                        <i class="ph ph-student text-xl text-primary mb-1 block mx-auto"></i>
+                        <span class="text-[11px] font-medium text-gray-600">Mhs Pendidikan Fisika</span>
+                    </div>
+                    <div class="bg-white p-3 rounded-card border border-gray-50 shadow-soft text-center">
+                        <i class="ph ph-chalkboard-teacher text-xl text-secondary mb-1 block mx-auto"></i>
+                        <span class="text-[11px] font-medium text-gray-600">Best Educare Mentor</span>
+                    </div>
+                    <div class="bg-white p-3 rounded-card border border-gray-50 shadow-soft text-center">
+                        <i class="ph ph-brain text-xl text-accent mb-1 block mx-auto"></i>
+                        <span class="text-[11px] font-medium text-gray-600">SD, SMP, & SMA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="program-matrix" class="lg:col-span-7 relative">
+                <div class="absolute -top-10 left-10 text-gray-300 font-serif text-sm italic animate-float">v = s / t</div>
+                <div class="absolute bottom-4 right-4 text-gray-300 font-serif text-sm italic animate-float-delayed">2x + 5 = 15</div>
+                <div class="absolute top-1/2 -right-6 text-gray-200 font-serif text-xl font-bold opacity-70 animate-float">F = m · a</div>
+
+                <div class="absolute inset-0 bg-gradient-to-tr from-blue-100/40 to-emerald-100/40 rounded-full blur-3xl -z-10 transform scale-90"></div>
+
+                <div class="grid sm:grid-cols-3 gap-5 p-2">
+                    <div class="bg-surface p-6 rounded-card shadow-card-shadow border border-gray-100/80 hover:-translate-y-1 transition-transform group">
+                        <div class="w-10 h-10 bg-blue-50 text-primary rounded-xl flex items-center justify-center text-xl mb-4 group-hover:bg-primary group-hover:text-white transition-colors"><i class="ph ph-calculator"></i></div>
+                        <h3 class="font-display font-bold text-gray-800 mb-1 text-sm">Matematika (SD & SMP)</h3>
+                        <p class="text-[11px] text-gray-400 leading-relaxed text-justify">Fokus pada fondasi berhitung, aljabar dasar, pecahan, dan logika angka yang menyenangkan.</p>
+                    </div>
+                    <div class="bg-surface p-6 rounded-card shadow-card-shadow border border-gray-100/80 hover:-translate-y-1 transition-transform group">
+                        <div class="w-10 h-10 bg-emerald-50 text-secondary rounded-xl flex items-center justify-center text-xl mb-4 group-hover:bg-secondary group-hover:text-white transition-colors"><i class="ph ph-leaf"></i></div>
+                        <h3 class="font-display font-bold text-gray-800 mb-1 text-sm">IPA / Sains (SD & SMP)</h3>
+                        <p class="text-[11px] text-gray-400 leading-relaxed text-justify">Pemahaman dasar alam, makhluk hidup, serta konsep fisik & energi tingkat dasar sekolah.</p>
+                    </div>
+                    <div class="bg-surface p-6 rounded-card shadow-card-shadow border border-gray-100/80 hover:-translate-y-1 transition-transform group">
+                        <div class="w-10 h-10 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center text-xl mb-4 group-hover:bg-purple-600 group-hover:text-white transition-colors"><i class="ph ph-atom"></i></div>
+                        <h3 class="font-display font-bold text-gray-800 mb-1 text-sm">Fisika (SMA)</h3>
+                        <p class="text-[11px] text-gray-400 leading-relaxed text-justify">Kupas tuntas mekanika, termodinamika, kelistrikan, hingga rumus kompleks menggunakan logika inti.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-24 border-gray-100">
+
+        <section id="tentang" class="max-w-4xl mx-auto text-center space-y-8">
+            <div class="inline-block bg-blue-50 text-primary text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider">Tentang Tutor</div>
+            <h2 class="font-display text-3xl font-bold text-text">Mengenal Lebih Dekat Restu Ramadhan</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 text-left text-gray-600 leading-relaxed mt-6">
+                <p class="text-justify">
+                    Halo! Saya seorang mahasiswa aktif program studi <strong>Pendidikan Fisika di Universitas Sriwijaya</strong>. Memiliki ketertarikan yang mendalam pada dunia sains dasar dan edukasi, fokus utama saya saat ini adalah mendampingi siswa <strong>SD dan SMP untuk pelajaran Matematika & IPA</strong>, serta khusus siswa <strong>SMA untuk penguasaan materi Fisika</strong>.
+                </p>
+                <p class="text-justify">
+                    Melalui metode ajar berbasis konsep, saya membantu anak-anak usia SD & SMP membangun logika berpikir yang kuat sejak dini, serta menolong siswa SMA memecahkan rumus-rumus Fisika yang rumit dengan cara yang jauh lebih sederhana dan terstruktur.
+                </p>
+            </div>
+
+            <div class="bg-white border border-gray-100 p-8 rounded-card shadow-soft grid grid-cols-2 md:grid-cols-4 gap-6 text-center mt-12">
+                <div>
+                    <div class="text-3xl font-display font-extrabold text-primary">SD-SMA</div>
+                    <div class="text-xs text-gray-400 mt-1">Jenjang Bimbingan</div>
+                </div>
+                <div>
+                    <div class="text-2xl font-display font-extrabold text-secondary mt-1">MTK, IPA, FISIKA</div>
+                    <div class="text-xs text-gray-400 mt-1">Fokus Pelajaran</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-display font-extrabold text-accent">1j 5m</div>
+                    <div class="text-xs text-gray-400 mt-1">Durasi per Sesi</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-display font-extrabold text-purple-600">UNSRI</div>
+                    <div class="text-xs text-gray-400 mt-1">Latar Belakang Kampus</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="program" class="mt-32">
+            <div class="text-center space-y-3 mb-16">
+                <h2 class="font-display text-3xl font-bold">Mengapa Belajar Bersama Saya?</h2>
+                <p class="text-gray-400 max-w-md mx-auto text-sm">Sistem pendekatan privat yang ramah anak dan disesuaikan dengan tingkat pemahaman masing-masing kelas.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-surface p-6 rounded-card border border-gray-100 shadow-soft hover:shadow-hover transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i class="ph ph-lightbulb text-2xl text-primary group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-gray-800 mb-2">Penjelasan Mudah</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed text-justify">Menjabarkan teori atau soal hitungan menggunakan analogi sederhana sehari-hari.</p>
+                </div>
+                <div class="bg-surface p-6 rounded-card border border-gray-100 shadow-soft hover:shadow-hover transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
+                        <i class="ph ph-tree-structure text-2xl text-secondary group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-gray-800 mb-2">Berbasis Konsep</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed text-justify">Mengutamakan penguatan nalar dan pengertian asal-usul rumus, bukan hafalan buta.</p>
+                </div>
+                <div class="bg-surface p-6 rounded-card border border-gray-100 shadow-soft hover:shadow-hover transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-accent group-hover:text-white transition-colors">
+                        <i class="ph ph-pencil-line text-2xl text-accent group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-gray-800 mb-2">Latihan Terstruktur</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed text-justify">Pemberian variasi latihan soal bertahap dari level paling mendasar hingga mahir.</p>
+                </div>
+                <div class="bg-surface p-6 rounded-card border border-gray-100 shadow-soft hover:shadow-hover transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i class="ph ph-users text-2xl text-primary group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-gray-800 mb-2">Bimbingan Personal</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed text-justify">Gaya komunikasi privat yang santai, sabar, dan bersahabat bagi anak-anak sekolah.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pengalaman" class="mt-32 grid lg:grid-cols-2 gap-16">
+            <div class="space-y-6">
+                <h2 class="font-display text-2xl font-bold mb-8">Riwayat Pengalaman</h2>
+                <div class="space-y-8 border-l-2 border-blue-100 ml-3 pl-8 relative">
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-1 w-5 h-5 bg-primary rounded-full border-4 border-white shadow-sm"></div>
+                        <h4 class="font-display font-bold text-gray-800">Magang Mengajar Fisika & Sains</h4>
+                        <p class="text-xs text-primary font-medium mb-1">Best Educare Palembang</p>
+                        <p class="text-xs text-gray-400 leading-relaxed text-justify">Menyampaikan materi pelajaran dengan metode interaktif, menarik perhatian siswa, serta memantau grafik perkembangan belajar anak secara berkala.</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[41px] top-1 w-5 h-5 bg-gray-300 rounded-full border-4 border-white shadow-sm"></div>
+                        <h4 class="font-display font-bold text-gray-800">Sekretaris Jenderal</h4>
+                        <p class="text-xs text-gray-400 font-medium mb-1">Organisasi Kemahasiswaan Internal Kampus</p>
+                        <p class="text-xs text-gray-400 leading-relaxed text-justify">Bertanggung jawab penuh atas arsitektur sistem pengarsipan administrasi formal serta mengesahkan regulasi alur persuratan lembaga kerja.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <h2 class="font-display text-2xl font-bold mb-8">Pencapaian & Kualifikasi</h2>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-gradient-to-br from-blue-50/50 to-white p-5 rounded-card border border-blue-100/50">
+                        <i class="ph ph-trophy text-2xl text-primary mb-2"></i>
+                        <h4 class="font-bold text-gray-800 text-sm mb-1">Olimpiade Fisika</h4>
+                        <p class="text-[11px] text-gray-400">Kontestan Aktif Seleksi Tingkat Regional</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-emerald-50/50 to-white p-5 rounded-card border border-emerald-100/50">
+                        <i class="ph ph-users-three text-2xl text-secondary mb-2"></i>
+                        <h4 class="font-bold text-gray-800 text-sm mb-1">Manajemen Tim</h4>
+                        <p class="text-[11px] text-gray-400">Apresiasi Kinerja Kepemimpinan Terbaik</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-amber-50/50 to-white p-5 rounded-card border border-amber-100/50">
+                        <i class="ph ph-chalkboard-teacher text-2xl text-accent mb-2"></i>
+                        <h4 class="font-bold text-gray-800 text-sm mb-1">Kualitas Instruksional</h4>
+                        <p class="text-[11px] text-gray-400">Skor Angka Evaluasi Pengajaran Puas Tinggi</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-gray-50 to-white p-5 rounded-card border border-gray-200/60">
+                        <i class="ph ph-graduation-cap text-2xl text-gray-700 mb-2"></i>
+                        <h4 class="font-bold text-gray-800 text-sm mb-1">Hasil Kelulusan</h4>
+                        <p class="text-[11px] text-gray-400">Pendampingan Tembus Kenaikan Nilai Siswa</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="mt-32 max-w-3xl mx-auto">
+            <h2 class="font-display text-2xl font-bold text-center mb-10">Pertanyaan Umum (FAQ)</h2>
+            <div class="space-y-4">
+                <details class="bg-white rounded-card shadow-soft border border-gray-100 p-5 group cursor-pointer">
+                    <summary class="font-display font-semibold text-gray-800 flex justify-between items-center list-none text-sm">
+                        Apakah menyediakan les secara online atau tatap muka (offline)?
+                        <i class="ph ph-caret-down transition-transform group-open:rotate-180 text-gray-400"></i>
+                    </summary>
+                    <p class="text-xs text-gray-400 mt-3 leading-relaxed pl-1 text-justify">Saya memfasilitasi keduanya. Kelas tatap muka langsung (offline) dikhususkan untuk area wilayah Palembang, sementara bimbingan daring (online) diakses via media Zoom/Google Meet ke seluruh Indonesia.</p>
+                </details>
+                <details class="bg-white rounded-card shadow-soft border border-gray-100 p-5 group cursor-pointer">
+                    <summary class="font-display font-semibold text-gray-800 flex justify-between items-center list-none text-sm">
+                        Berapa lama standar durasi untuk satu kali pertemuan?
+                        <i class="ph ph-caret-down transition-transform group-open:rotate-180 text-gray-400"></i>
+                    </summary>
+                    <p class="text-xs text-gray-400 mt-3 leading-relaxed pl-1 text-justify">Satu sesi pertemuan belajar berdurasi tepat 1 jam 5 menit. Alokasi waktu ini disusun agar penyerapan materi dasar berjalan optimal, fokus, serta efisien bagi konsentrasi belajar siswa.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="mt-32 bg-primary rounded-[28px] p-12 text-center text-white shadow-hover relative overflow-hidden">
+            <div class="absolute -top-24 -left-24 w-64 h-64 bg-white/5 rounded-full pointer-events-none"></div>
+            <div class="absolute -bottom-24 -right-24 w-64 h-64 bg-white/5 rounded-full pointer-events-none"></div>
+            
+            <div class="relative z-10 space-y-4">
+                <h2 class="font-display text-3xl font-bold">Siap Menaklukkan Ujian Sekolah Mendatang?</h2>
+                <p class="text-blue-100 max-w-lg mx-auto text-sm leading-relaxed text-justify md:text-center">Bangun pemahaman fondasi eksakta Matematika, IPA, & Fisika yang kuat dan buang rasa takut Anda pada hitungan sekarang juga.</p>
+                <div class="pt-4">
+                    <a href="#kontak" class="inline-block bg-white text-primary text-sm font-bold py-3.5 px-8 rounded-btn shadow-lg hover:-translate-y-0.5 transition-transform">
+                        Jadwalkan Pertemuan Pertama
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="mt-32 grid lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-5 space-y-6">
+                <h2 class="font-display text-2xl font-bold">Konsultasikan Kebutuhan Belajar</h2>
+                <p class="text-xs text-gray-400 leading-relaxed text-justify">Silakan tinggalkan pesan seputar kendala akademik siswa, penyesuaian kecocokan jadwal les, ataupun rincian biaya kelas privat.</p>
+                
+                <div class="space-y-4 pt-2">
+                    <a href="https://wa.me/6285379703262" target="_blank" class="flex items-center gap-4 bg-white p-4 rounded-card shadow-soft border border-gray-100 hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 bg-emerald-50 rounded-xl flex items-center justify-center text-secondary">
+                            <i class="ph ph-whatsapp-logo text-xl"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs font-bold text-gray-800">WhatsApp Resmi</div>
+                            <div class="text-xs text-gray-400">0853-7970-3262</div>
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/rstu_ctframe" target="_blank" class="flex items-center gap-4 bg-white p-4 rounded-card shadow-soft border border-gray-100 hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 bg-pink-50 rounded-xl flex items-center justify-center text-pink-500">
+                            <i class="ph ph-instagram-logo text-xl"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs font-bold text-gray-800">Media Sosial Instagram</div>
+                            <div class="text-xs text-gray-400">@rstu_ctframe</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+            <form class="lg:col-span-7 bg-white p-8 rounded-[24px] shadow-soft border border-gray-100 space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-gray-600 mb-1.5">Nama Lengkap Murid/Orang Tua</label>
+                    <input type="text" placeholder="Contoh: Budi Santoso" class="w-full text-sm px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary/10 focus:border-primary transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-gray-600 mb-1.5">Tingkat Kelas / Sekolah</label>
+                    <input type="text" placeholder="Contoh: Kelas 5 SD / Kelas 11 SMA" class="w-full text-sm px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary/10 focus:border-primary transition-all">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-gray-600 mb-1.5">Detail Catatan / Pertanyaan</label>
+                    <textarea rows="4" placeholder="Tuliskan kendala bab pelajaran..." class="w-full text-sm px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary/10 focus:border-primary transition-all"></textarea>
+                </div>
+                <button type="button" class="w-full bg-primary text-white text-sm font-semibold py-3.5 rounded-btn shadow-md hover:bg-blue-700 transition-colors">
+                    Kirim Pesan Bimbingan
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-100 mt-20 pt-12 pb-6">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-12 grid md:grid-cols-4 gap-8 mb-10">
+            <div class="col-span-2 space-y-3">
+                <span class="font-display font-bold text-lg text-text tracking-tight">Restu Ramadhan</span>
+                <p class="text-xs text-gray-400 max-w-sm leading-relaxed text-justify">
+                    Tutor spesialisasi bidang studi Matematika & IPA (SD/SMP) serta Fisika (SMA) yang berdedikasi mendampingi siswa meraih pencapaian akademik terbaiknya.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-display font-semibold text-sm mb-3">Tautan Navigasi</h4>
+                <ul class="space-y-1.5 text-xs text-gray-400">
+                    <li><a href="#beranda" class="hover:text-primary">Beranda Utama</a></li>
+                    <li><a href="#tentang" class="hover:text-primary">Profil Singkat</a></li>
+                    <li><a href="#program" class="hover:text-primary">Program Les</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-display font-semibold text-sm mb-3">Kontak Sosial</h4>
+                <ul class="space-y-1.5 text-xs text-gray-400">
+                    <li><a href="https://wa.me/6285379703262" target="_blank" class="hover:text-primary">WhatsApp Chat</a></li>
+                    <li><a href="https://instagram.com/rstu_ctframe" target="_blank" class="hover:text-primary">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-12 pt-6 border-t border-gray-50 flex flex-col md:flex-row justify-between items-center text-[11px] text-gray-400">
+            <p>&copy; 2026 Restu Ramadhan. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
